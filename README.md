@@ -55,55 +55,55 @@ The project uses the following AWS services:
 
 The application interface with user authentication and document management features.
 
-![SmartScale Website](images/website.png)
+![SmartScale Website](website.png)
 
 ### 2. Amazon EC2 Instances
 
 EC2 instances used to host the SmartScale application.
 
-![EC2 Instances](images/instances.png)
+![EC2 Instances](instances.png)
 
 ### 3. Auto Scaling Group
 
 Auto Scaling configuration used to manage application instance capacity.
 
-![Auto Scaling](images/autoscaling.png)
+![Auto Scaling](autoscaling.png)
 
 ### 4. Launch Template
 
 Launch template containing the configuration used when creating EC2 instances.
 
-![Launch Template](images/launchtemplate.png)
+![Launch Template](launchtemplate.png)
 
 ### 5. Application Load Balancer
 
 Application Load Balancer configured to distribute incoming application traffic.
 
-![Load Balancer](images/loadbalancer.png)
+![Load Balancer](loadbalancer.png)
 
 ### 6. Target Group
 
 Target group used to register and monitor application instances.
 
-![Target Group](images/targetgroup.png)
+![Target Group](targetgroup.png)
 
 ### 7. Amazon S3
 
 S3 storage used for application document storage.
 
-![Amazon S3](images/s3.png)
+![Amazon S3](s3.png)
 
 ### 8. Amazon DynamoDB Tables
 
 DynamoDB tables used to store application users, documents and sessions.
 
-![DynamoDB Tables](images/tables.png)
+![DynamoDB Tables](tables.png)
 
 ### 9. CloudWatch Dashboard
 
 CloudWatch dashboard displaying infrastructure monitoring metrics, including CPU utilization, memory usage, disk usage and healthy host count.
 
-![CloudWatch Dashboard](images/cloudwatch-dashboard.png)
+![CloudWatch Dashboard](dashboard.png)
 
 ## Learning Outcomes
 
