@@ -1,0 +1,25 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+.env
+
+# Virtual environments
+.venv-1/
+venv/
+
+# Python cache and testing
+.pytest_cache/
+.mypy_cache/
+
+# Environment and secrets
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
