@@ -55,7 +55,7 @@ The project uses the following AWS services:
 
 The application interface with user authentication and document management features.
 
-![SmartScale Website](images/website.png)
+![SmartScale Website](website.png)
 
 ### 2. Amazon EC2 Instances
 
