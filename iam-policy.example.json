@@ -1,0 +1,9 @@
+{
+ "Version":"2012-10-17",
+ "Statement":[
+  {"Effect":"Allow","Action":["dynamodb:GetItem","dynamodb:PutItem","dynamodb:DeleteItem","dynamodb:Query"],"Resource":["arn:aws:dynamodb:us-east-1:ACCOUNT_ID:table/SmartScaleUsers","arn:aws:dynamodb:us-east-1:ACCOUNT_ID:table/SmartScaleDocuments","arn:aws:dynamodb:us-east-1:ACCOUNT_ID:table/SmartScaleSessions"]},
+  {"Effect":"Allow","Action":["s3:GetObject","s3:PutObject","s3:DeleteObject","s3:AbortMultipartUpload"],"Resource":"arn:aws:s3:::smartscale-user-files-REPLACE/users/*"},
+  {"Effect":"Allow","Action":"s3:GetObject","Resource":"arn:aws:s3:::smartscale-web-media-REPLACE/images/hero.svg"},
+  {"Effect":"Allow","Action":"sns:Publish","Resource":"arn:aws:sns:us-east-1:ACCOUNT_ID:smartscale-client-updates"}
+ ]
+}
